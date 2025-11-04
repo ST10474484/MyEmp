@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyEmp</string>
+    <string name="title_activity_fee_calculator">FeeCalculatorActivity</string>
+    <string name="title_activity_long_courses">LongCoursesActivity</string>
+    <string name="title_activity_short_courses">ShortCoursesActivity</string>
+    <string name="title_activity_about">AboutActivity</string>
+    <string name="title_activity_gallery">GalleryActivity</string>
+    <string name="title_activity_order">OrderActivity</string>
+</resources>
